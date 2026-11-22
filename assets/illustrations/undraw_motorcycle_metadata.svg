@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CCFF00" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <!-- Background ground plane -->
+  <ellipse cx="400" cy="480" rx="340" ry="24" fill="#21262d" opacity="0.6"/>
+  <!-- Motorcycle Wheels -->
+  <circle cx="270" cy="420" r="58" fill="#161b22" stroke="#30363d" stroke-width="12"/>
+  <circle cx="270" cy="420" r="32" fill="#0d1117" stroke="#CCFF00" stroke-width="6"/>
+  <circle cx="530" cy="420" r="58" fill="#161b22" stroke="#30363d" stroke-width="12"/>
+  <circle cx="530" cy="420" r="32" fill="#0d1117" stroke="#CCFF00" stroke-width="6"/>
+  <!-- Motorcycle Frame -->
+  <path d="M 270 420 L 360 410 L 410 350 L 480 350 L 530 420" fill="none" stroke="#e6edf3" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 360 410 L 440 410 L 500 370" fill="none" stroke="#CCFF00" stroke-width="8" stroke-linecap="round"/>
+  <path d="M 410 350 L 430 410" fill="none" stroke="#8b949e" stroke-width="8"/>
+  <!-- Fuel Tank / Body -->
+  <path d="M 370 330 Q 420 300 470 330 L 460 360 L 380 360 Z" fill="#CCFF00"/>
+  <!-- Seat & Tail -->
+  <path d="M 330 335 Q 365 330 390 350 L 350 360 Z" fill="#30363d"/>
+  <!-- Handlebars & Fork -->
+  <path d="M 530 420 L 490 280 L 465 270" fill="none" stroke="#e6edf3" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="460" cy="268" r="9" fill="#CCFF00"/>
+  <!-- Headlight -->
+  <path d="M 505 295 L 530 290 L 525 315 Z" fill="#e6edf3" opacity="0.8"/>
+  <!-- Rider Silhouette (unDraw style flat vector) -->
+  <circle cx="410" cy="210" r="28" fill="#e6edf3"/> <!-- Helmet -->
+  <path d="M 425 210 Q 440 215 425 228 Z" fill="#0d1117"/> <!-- Visor -->
+  <path d="M 385 242 Q 410 236 430 250 L 450 310 L 385 330 Z" fill="#21262d"/> <!-- Torso -->
+  <path d="M 420 255 L 465 272" fill="none" stroke="#21262d" stroke-width="14" stroke-linecap="round"/> <!-- Arm -->
+  <path d="M 390 325 L 425 385 L 450 405" fill="none" stroke="#30363d" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/> <!-- Leg -->
+  <!-- Telemetry Sensor Pulse & Signal Beams -->
+  <circle cx="395" cy="380" r="14" fill="#CCFF00" opacity="0.9"/>
+  <circle cx="395" cy="380" r="28" fill="none" stroke="#CCFF00" stroke-width="2" stroke-dasharray="4,4" opacity="0.7"/>
+  <circle cx="395" cy="380" r="44" fill="none" stroke="#CCFF00" stroke-width="1.5" stroke-dasharray="6,6" opacity="0.4"/>
+  <!-- CAN Bus / OBD Signal Stream -->
+  <path d="M 415 365 Q 490 290 560 300 T 660 250" fill="none" stroke="#58A6FF" stroke-width="3" stroke-dasharray="6,4"/>
+  <rect x="620" y="210" width="80" height="32" rx="8" fill="#161b22" stroke="#58A6FF" stroke-width="1.5"/>
+  <text x="660" y="231" fill="#58A6FF" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle">CAN 500k</text>
+</svg>

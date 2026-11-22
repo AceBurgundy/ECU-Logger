@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  <!-- Ground plane -->
+  <ellipse cx="400" cy="490" rx="340" ry="24" fill="#21262d" opacity="0.6"/>
+  <!-- Central AI Neural Core / Agent Brain -->
+  <rect x="240" y="160" width="320" height="240" rx="20" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <!-- Window Header -->
+  <rect x="240" y="160" width="320" height="36" rx="20" fill="#21262d"/>
+  <circle cx="264" cy="178" r="6" fill="#f85149"/>
+  <circle cx="282" cy="178" r="6" fill="#d29922"/>
+  <circle cx="300" cy="178" r="6" fill="#2ea043"/>
+  <text x="400" y="183" fill="#8b949e" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle">AI RESEARCH WORKFLOW</text>
+  <!-- Neural Network Nodes & Links inside window -->
+  <!-- Layer 1: Sensor Inputs -->
+  <circle cx="290" cy="240" r="14" fill="#CCFF00"/>
+  <circle cx="290" cy="290" r="14" fill="#CCFF00"/>
+  <circle cx="290" cy="340" r="14" fill="#CCFF00"/>
+  <!-- Layer 2: Hidden / Agent Nodes -->
+  <circle cx="400" cy="230" r="16" fill="#58A6FF"/>
+  <circle cx="400" cy="285" r="18" fill="#CCFF00"/>
+  <circle cx="400" cy="345" r="16" fill="#58A6FF"/>
+  <!-- Layer 3: Output Predictions -->
+  <circle cx="510" cy="260" r="15" fill="#3fb950"/>
+  <circle cx="510" cy="320" r="15" fill="#a371f7"/>
+  <!-- Synaptic Connections -->
+  <line x1="290" y1="240" x2="400" y2="230" stroke="#CCFF00" stroke-width="2" opacity="0.7"/>
+  <line x1="290" y1="240" x2="400" y2="285" stroke="#CCFF00" stroke-width="2" opacity="0.8"/>
+  <line x1="290" y1="290" x2="400" y2="285" stroke="#58A6FF" stroke-width="2" opacity="0.8"/>
+  <line x1="290" y1="340" x2="400" y2="285" stroke="#CCFF00" stroke-width="2" opacity="0.7"/>
+  <line x1="290" y1="340" x2="400" y2="345" stroke="#58A6FF" stroke-width="2" opacity="0.7"/>
+  <line x1="400" y1="230" x2="510" y2="260" stroke="#3fb950" stroke-width="2" opacity="0.8"/>
+  <line x1="400" y1="285" x2="510" y2="260" stroke="#CCFF00" stroke-width="2" opacity="0.9"/>
+  <line x1="400" y1="285" x2="510" y2="320" stroke="#CCFF00" stroke-width="2" opacity="0.9"/>
+  <line x1="400" y1="345" x2="510" y2="320" stroke="#a371f7" stroke-width="2" opacity="0.8"/>
+  <!-- Data Floating Cards around AI Core -->
+  <rect x="130" y="270" width="100" height="48" rx="10" fill="#161b22" stroke="#CCFF00" stroke-width="1.5"/>
+  <text x="180" y="292" fill="#CCFF00" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">RPM &amp; TPS</text>
+  <text x="180" y="307" fill="#8b949e" font-family="sans-serif" font-size="9" text-anchor="middle">100Hz Telemetry</text>
+  <rect x="570" y="270" width="105" height="48" rx="10" fill="#161b22" stroke="#58A6FF" stroke-width="1.5"/>
+  <text x="622" y="292" fill="#58A6FF" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">Agent Action</text>
+  <text x="622" y="307" fill="#8b949e" font-family="sans-serif" font-size="9" text-anchor="middle">Autonomous Model</text>
+  <!-- Researcher / Engineer Avatar (unDraw style) -->
+  <circle cx="210" cy="420" r="22" fill="#e6edf3"/>
+  <path d="M 188 448 Q 210 442 232 448 L 244 500 L 176 500 Z" fill="#21262d"/>
+  <rect x="195" y="460" width="30" height="22" rx="3" fill="#CCFF00"/>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  <!-- Ground plane -->
+  <ellipse cx="400" cy="490" rx="340" ry="24" fill="#21262d" opacity="0.6"/>
+  <!-- Central Cockpit Dashboard Window -->
+  <rect x="200" y="150" width="400" height="260" rx="20" fill="#161b22" stroke="#CCFF00" stroke-width="2"/>
+  <!-- Window Header -->
+  <rect x="200" y="150" width="400" height="38" rx="20" fill="#21262d"/>
+  <circle cx="224" cy="169" r="6" fill="#f85149"/>
+  <circle cx="242" cy="169" r="6" fill="#d29922"/>
+  <circle cx="260" cy="169" r="6" fill="#2ea043"/>
+  <text x="400" y="174" fill="#CCFF00" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle">MODULAR COCKPIT GRID</text>
+  <!-- Card 1: Gauge -->
+  <rect x="220" y="205" width="165" height="85" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="235" y="226" fill="#8b949e" font-family="sans-serif" font-size="10" font-weight="bold">ENGINE SPEED</text>
+  <text x="235" y="265" fill="#e6edf3" font-family="sans-serif" font-size="32" font-weight="bold">9200</text>
+  <text x="350" y="265" fill="#CCFF00" font-family="sans-serif" font-size="12" font-weight="bold">RPM</text>
+  <!-- Card 2: Status -->
+  <rect x="405" y="205" width="175" height="85" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="420" y="226" fill="#8b949e" font-family="sans-serif" font-size="10" font-weight="bold">VVA CAM STATUS</text>
+  <rect x="420" y="238" width="58" height="24" rx="6" fill="#238636"/>
+  <text x="449" y="254" fill="#ffffff" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle">ACTIVE</text>
+  <!-- Card 3: Wide Chart/Trace -->
+  <rect x="220" y="305" width="360" height="85" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <path d="M 235 365 Q 280 325 330 350 T 430 320 T 520 340 T 565 315" fill="none" stroke="#CCFF00" stroke-width="3"/>
+  <text x="235" y="325" fill="#8b949e" font-family="sans-serif" font-size="10" font-weight="bold">METADATA RESEARCH TRACE</text>
+  <!-- Person / User interacting with Cockpit (unDraw style) -->
+  <circle cx="630" cy="380" r="26" fill="#e6edf3"/>
+  <path d="M 605 412 Q 630 406 655 412 L 670 480 L 590 480 Z" fill="#21262d"/>
+  <!-- Pointing arm to dashboard -->
+  <path d="M 620 425 L 580 360" fill="none" stroke="#21262d" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="580" cy="360" r="7" fill="#CCFF00"/>
+</svg>
