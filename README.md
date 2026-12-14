@@ -42,27 +42,39 @@ flutter pub get
 
 ## 🚀 Core Features
 
-* 📱 **Responsive Multi-Column Cockpit (4 / 6 / 8 Columns, 2-Span Default):** Dynamically scales across screen widths while keeping cards at **2-column × 2-row** defaults rendered flush in GitHub Primer dark aesthetics (`#0D1117`):
+### 📱 Adaptive Cockpit & Customization
+* **Responsive Multi-Column Grid (`4 / 6 / 8` Columns):** Dynamically scales across screen widths while keeping cards at **2-column × 2-row** defaults rendered flush in GitHub Primer dark aesthetics (`#0D1117`):
   * **Phone Portrait (`<600dp`):** 4 grid columns (2 cards per row).
   * **Tablet Portrait / Phone Landscape (`600dp–900dp`):** 6 grid columns (3 cards per row).
   * **Large Tablet / Wide Landscape (`>900dp`):** 8 grid columns (4 cards per row).
-* 🎨 **Interactive Fluid Edit Mode & Saved Cockpit Carousel:**
-  * **Quiet Smooth Entry & Exit Scale:** Long-pressing enters Edit Mode with a smooth cubic downscale transition without distracting idle jiggle. Selecting **Check (Save)** or **Cancel (Discard)** smoothly animates all cards back to `1.0x` scale.
-  * **Drag-Only Jiggle & Physical Slide-Away Reflow:** Holding and dragging a card activates the jiggle animation exclusively for the active drag, while neighboring cards smoothly and physically slide out of the way (`AnimatedPositioned`) to open drop space when hovering over or between cards. Dropping immediately stops the jiggle.
-  * **Pixel-Accurate 8-Point Edge & Corner Resizing:** Selecting a card highlights it in Bright Neon Yellow (`0xFFCCFF00`) with 4 corner and 4 edge drag handles. Dragging any edge or corner tracks your hand pixel-for-pixel in real time and snaps cleanly up to the active max columns (`4`, `6`, or `8`) and up to `4` rows.
-  * **Contextual Card Settings & Alignment Editor (Up to 80.0 pt):** Tapping the glowing Neon Yellow edit button between Cancel and Save opens **Card Settings**, allowing per-card font sizes up to **80.0 pt** plus independent **Left / Center / Right** text alignment controls for Title, Numeric Value, and Unit badge.
-  * **Simplified Saved Layouts Carousel & Deduplication:** Displays clean grid-only miniature card layouts with side-by-side **Preview** and **Delete** controls. Pressing Save deduplicates layouts against the non-deletable `Factory Cockpit` baseline and existing presets.
-* ✨ **Glassmorphism UI, Onboarding & About Page:**
-  * **Glassmorphic Dialog Backdrops:** All modal dialogs across the app feature frosted glass blur backdrops (`GlassDialog`).
-  * **First-Time Onboarding Carousel:** Guided multi-slide onboarding with unDraw SVG illustrations explaining motorcycle metadata collection for AI agents and research.
-  * **Superscript Info (`i`) & About Screen:** Quick access to a clean, rider-friendly overview and quick-start guide right from the app title bar.
-  * **Dismissible Toasts & Minimal Loading Screen:** Tap any toast notification to dismiss it early; streamlined borderless loading screen.
-* 🔒 **Full-Screen Immersive Pocket Lock:** Root-level overlay rendered above the `AppBar`, notification shade, camera cutout, and bottom navigation bar (`SystemUiMode.immersiveSticky`) with a randomized 4-digit PIN challenge and glove-friendly keypad—blocking accidental pulls or taps while keeping telemetry visible and logging active underneath.
-* 📁 **Custom Log Storage Folder & Dual-Stream Persistence:** Glassmorphic **Log Storage Folder** dialog with system folder browsing, direct path entry, quick presets, Android SAF URI normalization (`primary:`, `home:`, `raw:`), and auto-shown **Grant All Files Access** recovery when Android restricts a directory. Simultaneously writes `raw_can_*.log`, `telemetry_*.csv`, and `remap_matrix_*.json`.
-* 📶 **Color-Coded Bluetooth FAB & Euro-5 CAN Polling:** Dynamic floating action button reflecting connection state (Grey: Disconnected, Orange: Scanning/Connecting, Green: Connected & Logging, Red: Error) paired with ISO 15765-4 CAN (`ATSP6` / `ATSH7DF` / `ATCAF1` / `ATCRA7E8`) real-time Mode 01 OBD-II polling for Yamaha Euro-5 ECUs.
-* ⚡ **Real-Time Speed-Density VE Calculation:** Evaluates thermodynamic Volumetric Efficiency using the ideal gas law and trims it via Short-Term and Long-Term Fuel Trims (`STFT + LTFT`), safely outputting `0.0%` when the engine is off (`RPM == 0`).
-* 🔄 **Lifecycle Auto-Save Engine:** Listens to `AppLifecycleState` hooks to automatically flush and save logs when paused, backgrounded, or disconnected.
-* 📜 **Collapsible Monospace Log Drawer:** Rolling 200-line console drawer rendered in `Google Sans Code` with instant clear controls and packet counters.
+* **Quiet Edit Entry & Smooth Exit Scale:** Long-pressing enters Edit Mode with a smooth cubic downscale transition without distracting idle jiggle. Selecting **Check (Save)** or **Cancel (Discard)** smoothly animates all cards back to `1.0x` scale.
+* **Drag-Only Jiggle & Physical Slide-Away Reflow:** Holding and dragging a card activates the jiggle animation exclusively for the active drag, while neighboring cards smoothly and physically slide out of the way (`AnimatedPositioned`) to open drop space. Dropping immediately stops the jiggle.
+* **Pixel-Accurate 8-Point Edge & Corner Resizing:** Selecting a card highlights it in Bright Neon Yellow (`0xFFCCFF00`) with 4 corner and 4 edge drag handles that track your hand pixel-for-pixel and snap cleanly up to the active max columns (`4`, `6`, or `8`) and up to `4` rows.
+* **Card Settings & Text Alignment (Up to 80.0 pt):** Tapping the glowing Neon Yellow edit button between Cancel and Save opens **Card Settings**, allowing per-card font sizes up to **80.0 pt** plus independent **Left / Center / Right** text alignment for Title, Numeric Value, and Unit badge.
+* **Simplified Saved Layouts Carousel:** Displays clean grid-only miniature card layouts with side-by-side **Preview** and **Delete** controls, automatically deduplicating against the non-deletable `Factory Cockpit` baseline and existing presets.
+
+### ✨ Glassmorphism UI, Onboarding & About
+* **Glassmorphic Dialog Backdrops:** All modal dialogs across the app feature frosted glass blur backdrops (`GlassDialog`).
+* **First-Time Onboarding Carousel:** Guided multi-slide onboarding with unDraw SVG illustrations explaining motorcycle metadata collection for AI agents and research.
+* **Superscript Info (`i`) & About Screen:** Quick access to a clean, rider-friendly overview and quick-start guide right from the app title bar.
+* **Dismissible Toasts & Minimal Loading Screen:** Tap any toast notification to dismiss it early; streamlined borderless loading screen.
+
+### 🔒 Full-Screen Immersive Pocket Lock
+* **Edge-to-Edge System Lock:** Root-level overlay rendered above the `AppBar`, notification shade, camera cutout, and bottom navigation bar (`SystemUiMode.immersiveSticky`) to prevent accidental pulls or pocket taps.
+* **Randomized 4-Digit PIN Challenge:** Glove-friendly numeric keypad with a fresh 4-digit PIN on every activation while keeping live telemetry visible and background logging active underneath.
+
+### 📡 Bluetooth & Euro-5 CAN Telemetry
+* **Color-Coded Bluetooth FAB:** Dynamic floating action button reflecting live connection state: Grey (Disconnected), Orange (Scanning / Connecting), Green (Connected & Logging), Red (Error).
+* **Yamaha Euro-5 CAN Polling:** ISO 15765-4 CAN (`ATSP6` / `ATSH7DF` / `ATCAF1` / `ATCRA7E8`) real-time Mode 01 OBD-II polling engineered for NEXAS NexLink BLE 5.0 and ELM327 adapters.
+* **Collapsible Monospace Log Drawer:** Rolling 200-line console drawer rendered in `Google Sans Code` with instant clear controls and packet counters.
+
+### 📁 Custom Storage & Dual-Stream Logging
+* **Custom Log Storage Folder Dialog:** Glassmorphic folder picker supporting system browsing, direct path entry, quick presets, Android SAF URI normalization (`primary:`, `home:`, `raw:`), and auto-shown **Grant All Files Access** recovery when Android restricts a directory.
+* **Dual-Stream File Persistence:** Simultaneously writes raw incoming CAN hex frames (`raw_can_*.log`), structured CSV metrics (`telemetry_*.csv`), and the 16x11 tuning accumulator matrix (`remap_matrix_*.json`).
+
+### ⚡ Speed-Density VE & Lifecycle Resilience
+* **Real-Time Volumetric Efficiency:** Evaluates thermodynamic VE using the ideal gas law and trims it via Short-Term and Long-Term Fuel Trims (`STFT + LTFT`), safely outputting `0.0%` when the engine is off (`RPM == 0`).
+* **Lifecycle Auto-Save Engine:** Listens to `AppLifecycleState` hooks to automatically flush and save logs when paused, backgrounded, or disconnected.
 
 ---
 
